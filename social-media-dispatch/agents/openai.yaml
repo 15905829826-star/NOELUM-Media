@@ -1,0 +1,4 @@
+interface:
+  display_name: "自媒体分发"
+  short_description: "按当前品牌处理成片、封面、平台文案、跨时区定时发布和回执复盘"
+  default_prompt: "用 $social-media-dispatch 为当前账号分发这期成片，核对封面、各站文案、当地时间和后台回执。"
